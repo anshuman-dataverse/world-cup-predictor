@@ -14,18 +14,23 @@ if str(REPO_ROOT) not in sys.path:
 
 import streamlit as st  # noqa: E402
 
-from app import theme  # noqa: E402
-from app.components import calibration as calibration_tab  # noqa: E402
-from app.components import chat as chat_tab  # noqa: E402
-from app.components import h2h as h2h_tab  # noqa: E402
-from app.components import simulator as simulator_tab  # noqa: E402
-
 st.set_page_config(
     page_title="World Cup Predictor & Analyst",
     page_icon="⚽",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
+
+# Bridge secrets + first-boot data download. MUST happen before any worldcup imports
+# that try to read data/raw or data/chroma.
+from app.bootstrap import ensure_data_ready  # noqa: E402
+ensure_data_ready()
+
+from app import theme  # noqa: E402
+from app.components import calibration as calibration_tab  # noqa: E402
+from app.components import chat as chat_tab  # noqa: E402
+from app.components import h2h as h2h_tab  # noqa: E402
+from app.components import simulator as simulator_tab  # noqa: E402
 
 theme.inject_theme()
 theme.show_loader(duration_s=1.6)
