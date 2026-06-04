@@ -85,11 +85,18 @@ def structured_lookup(
 
 
 def vector_search(query: str, *, k: int = 8) -> list[RetrievedRow]:
-    """Run Chroma similarity search. Returns rows as `RetrievedRow`s."""
-    store = load_index()
-    if store._collection.count() == 0:
+    """Run Chroma similarity search. Returns rows as `RetrievedRow`s.
+
+    Returns an empty list on any chromadb failure so callers can fall back to
+    structured retrieval.
+    """
+    try:
+        store = load_index()
+        if store._collection.count() == 0:
+            return []
+        docs = store.similarity_search(query, k=k)
+    except Exception:
         return []
-    docs = store.similarity_search(query, k=k)
     out = []
     for d in docs:
         m = d.metadata
