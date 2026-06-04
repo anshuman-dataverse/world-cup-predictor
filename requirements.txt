@@ -1,0 +1,37 @@
+# Core LangChain — 0.3 line (LCEL + structured output + tool-calling agents, no LangGraph)
+langchain~=0.3.27
+langchain-core~=0.3.78
+langchain-community~=0.3.27
+langchain-openai~=0.3.35
+langchain-anthropic~=0.3.22
+langchain-chroma~=0.2.6
+
+# Vector store backing
+chromadb>=1.0.20,<2
+
+# LLM SDKs (used via langchain wrappers)
+openai>=1.50,<3
+anthropic>=0.40,<1
+
+# Data / numerics
+pandas>=2.2,<3
+numpy>=1.26,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+
+# App + viz
+streamlit>=1.36,<2
+matplotlib>=3.9,<4
+plotly>=5.22,<7
+
+# Utilities
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+requests>=2.32,<3
+tqdm>=4.66,<5
+pyarrow>=16,<25
+
+# Testing & quality
+pytest>=8,<10
+pytest-cov>=5,<8
+ruff>=0.5,<1

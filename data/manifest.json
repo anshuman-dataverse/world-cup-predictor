@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-06-04T14:44:45+00:00",
+  "sources": [
+    {
+      "name": "martj42_international_results",
+      "url": "https://raw.githubusercontent.com/martj42/international_results/master/results.csv",
+      "local_path": "data/raw/results.csv",
+      "downloaded_at": "2026-06-04T14:44:45+00:00",
+      "bytes": 3721176,
+      "rows": 49378,
+      "sha256": "7f3d1becd7653e486c012fb82ed4f276b417f60bfbf293f04401c231b39cb304",
+      "expected_columns": [
+        "date",
+        "home_team",
+        "away_team",
+        "home_score",
+        "away_score",
+        "tournament",
+        "city",
+        "country",
+        "neutral"
+      ],
+      "description": "International football results from 1872 to present. Maintained by GitHub user martj42. Public raw CSV \u2014 no auth required."
+    }
+  ]
+}
