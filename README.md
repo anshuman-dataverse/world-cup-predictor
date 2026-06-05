@@ -147,11 +147,6 @@ data/        raw/, processed/, chroma/, manifest.json
 - **Evelyna Pavlatos** — presentation slides
 - **Karan Veer Singh Jerial** — code review, presentation slides
 
-- **<member>** — data layer + validation
-- **<member>** — features (Elo, form, h2h) + no-leakage tests
-- **<member>** — Poisson/Dixon-Coles + calibration
-- **<member>** — agent, tools, RAG
-- **<member>** — Streamlit, demo, docs
 
 ## License / attribution
 
