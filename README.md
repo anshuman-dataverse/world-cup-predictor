@@ -144,8 +144,8 @@ data/        raw/, processed/, chroma/, manifest.json
 ## Team contributions
 
 - **Anshuman Singh** — data layer, validation, features (Elo, form, h2h), no-leakage tests, Poisson/Dixon-Coles, calibration, agent, tools, RAG, Streamlit, demo
-- **Evelyna Pavlatos** — presentation slides
-- **Karan Veer Singh Jerial** — code review, presentation slides
+- **Evelyna Pavlatos** — presentation slides, video presentation.
+- **Karan Veer Singh Jerial** — code review, presentation slides review.
 
 
 ## License / attribution
